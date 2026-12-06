@@ -1,0 +1,856 @@
+02/12/2026
+Manual testing
+--------------
+Module 1: Software testing concepts
+Module 2: Testing project(Practical) 
+Module 3: Agile process
+
+
+Software
+--------
+A software is a collection of computer programs that helps us to perform a task....
+ 
+Types of software:
+    1. System software 
+        Ex: Device Drivers, OS, servers, Utilities etc
+    
+    2. Programming Software
+        Ex: Compilers, Debuggers, Interpreters etc
+    
+    3. Application software
+        Ex: Web Applications, Mobile Apps, Desktop Applications etc...
+    
+Software Testing and Why?
+-------------------------
+1. Is a part of software development process
+2. Is an activity to detect and identify the defects in the software
+3. Objective of testing is to release quality product to the client/Customer
+
+Software Quality (customer Justification)
+----------------
+Bug-free
+Delivered on time
+Within budget
+Meets requirements and/or expectations
+Maintainable
+
+Project and Product?
+--------------------
+If the application is developed for specific customer based on the requirement then it is called Projet
+
+If the application is developed for multiple customers based on the market requirements then it is called product
+
+Error, Bug/defect, Failure
+--------------------------
+Error
+An Error is a human mistake made during software development.
+It can happen when a developer misunderstands a requirement, writes incorrect logic, or makes a coding mistake.
+
+Bug:
+A Bug or Defect is a flaw in the software caused by an error. The software does not behave as expected according to the requirements.
+
+Failure:
+A Failure occurs when the software actually executes and produces an incorrect result or does not perform its expected functionality.
+
+
+Why the software has Bugs?
+--------------------------
+1. Miscommunication or no communication
+    When requirements are not communicated properly between clients, business analysts, developers, and testers, misunderstandings occur.
+
+2. Software complexity
+    Modern applications contains multiple modules, integrations, databases, API's and dependencies.
+    As complexity increases, the chances of introducing defects also increases
+
+3. Programming efforts
+    Developers may introduce bugs because of coding mistakes, incorrect logic, insufficient code reviews, time pressure, or lack of proper development practices.
+
+4. Changing Requirements
+    Sometimes clients change requirements during development or after development has started.
+    These changes may introduce new defects or affect existing functionality.
+
+5. Lack of Skilled Testers
+    If testers do not have sufficient testing knowledge, domain understanding, or experience, they may miss important defects.
+
+
+SDLC (Software Development Lift Cycle)
+--------------------------------------
+Software Development Life Cycle is a process used by software industry to design, develop and test the software
+
+p peoples  
+p process 
+p products 
+
+Requirements -> Design -> Developement -> Testing -> Maintenance
+
+1. Waterfall model
+
+Requirements -> system Design -> Implementaiton -> Testing -> Deployment -> Maintenance
+
+SRS document = Sofware Requirement specification
+The Waterfall Model is a traditional SDLC model in which software development activities are performed sequentially. Each phase should be completed before moving to the next phase.
+Advantages:
+    1. Quality of the product will be good(Every phase will have clear documentation)
+    2. Since requirements changes are not allowed, chances of finding bugs will less
+    3. Initial investment is less since the testers are hired at the later stages
+    4.  Preferred for small projects where requirements are freezed
+Disadvantages:
+    1. Requirement changes are not allowed
+    2. If there is a defect in the requirement that will be continued in later phases
+    3. Total investment is more, because time taking for rework on defect is time consuming which leads to high investment
+    4. Testers will be hired only after Implementation
+
+2. Spiral Model
+1. It is an Iterative Model(Version Control model)
+2. Spiral Model overcome drawbacks of waterfall model
+3. We follow the spiral model whenever there is dependency on the modules
+4. In every cycle, A new software will be released to customer
+5. Software released in mutliple version. so it is also called Version Control Model
+
+Advantages:
+    1. Testing is done in every cycle, before going to the next cycle
+    2. Customer will get to use the software for every module
+    3. Requirement changes are allowed after every cycle before going to the next cycle
+Disadvantages:
+    1. Requirement changes are not allowed in between the cycle
+    2. every cycle of spiral model looks like waterfall model
+    3. There is not testing phase in requirement & design phase
+
+Prototype -> Blueprint of the software. 
+Initial requirements from the customer -> develop prototype -> Explain this prototype to the customer -> Design -> Implementation -> Testing -> Deployment -> Maintenance
+
+## VV Model (Verification & Validation)
+The V-Model consists of Verification and Validation. Verification includes requirement analysis, system design, detailed design, and coding-related work products. Validation includes Unit Testing, Integration Testing, System Testing, and User Acceptance Testing. Each testing level corresponds to a particular development phase.
+
+## Verification:
+
+1. Verification checks whether we are building the product right.
+2. Focuses on documents, requirements, and design work products.
+3. Uses Static Testing techniques (Reviews, Walkthroughs, and Inspections).
+4. Does not require executing the actual software.
+
+## Validation:
+
+1. Validation checks whether we are building the right product.
+2. Focuses on the actual software.
+3. Uses Dynamic Testing techniques.
+4. Checks whether the software meets customer and user requirements.
+
+1. Requirement Gathering and Analysis Phase
+In this phase, the Business Analyst (BA), clients, stakeholders, and other team members gather and analyze the requirements.
+
+Based on the requirements, documents are prepared:
+1. BRS – Business Requirement Specification
+2. CRS – Customer Requirement Specification
+3. URS – User Requirement Specification
+4. SRS – Software Requirement Specification
+Simple explanation: First, we understand what the customer wants and document those requirements.
+2. Design Phase
+Yes! In this phase, developers and architects refer to the requirement documents (especially SRS) and prepare the design documents.
+
+Two important design documents are:
+1. HLD (High-Level Design): Explains the overall system architecture, major modules, and how different modules interact with each other.
+2. LLD (Low-Level Design): Explains the internal details of each module, including logic, classes, methods, and data flow.
+
+## Testing Phases in V-Model
+Unit Testing (White Box Testing Techniques) (LLD)
+Integration Testing (HLD)
+System Testing (Black Box Testing Techniques) (SRS)
+User Acceptance Testing (BRS / CRS / URS)
+Developers => Mainly responsible for Unit Testing and Integration Testing.
+
+## Static Testing
+Testing project-related documents and work products without executing the actual software is called Static Testing.
+Static Testing Techniques:
+Review:
+A process of examining documents or work products to identify defects and ensure they meet specified requirements.
+
+Walkthrough:
+A review technique in which the author explains the document or work product step by step to other team members to collect feedback and identify defects.
+
+Inspection:
+A formal review technique in which documents or work products are examined systematically by a team to identify defects. It follows a defined process with assigned roles and recorded findings.
+
+## Dynamic Testing
+
+Testing the actual software by executing the application with test data and comparing actual results with expected results is called Dynamic Testing.
+
+Dynamic Testing Levels:
+
+1. Unit Testing
+2. Integration Testing
+3. System Testing
+4. User Acceptance Testing
+
+## Advantages:
+
+1. Testing activities are involved in every phase of the Software Development Life Cycle (SDLC).
+2. Defects can be identified at an early stage.
+3. Improves software quality and reliability.
+4. Provides better test coverage.
+5. Helps ensure that the final product meets customer requirements.
+
+## Disadvantages:
+1. Documentation is more.
+2. Initial investment is more.
+3. Requires proper planning and coordination between development and testing teams.
+4. Changes in requirements can affect both development and corresponding testing activities.
+
+03/12/2026
+----------
+1. QA – Quality Assurance
+Meaning: QA focuses on the process of developing the product to ensure that the right processes and standards are followed to prevent defects.
+- Focuses on processes and procedures.
+- Process-oriented.
+- Preventive approach (prevents defects).
+- Involves the entire SDLC.
+- Includes process audits, standards, and process improvements.
+Example: Checking whether the development team is following the correct coding standards, review processes, and development procedures.
+2. QC – Quality Control
+Meaning: QC focuses on checking the actual product to identify defects and ensure that it meets the specified requirements.
+- Focuses on the actual product.
+- Product-oriented.
+- Corrective/detection approach (identifies defects).
+- Includes testing activities.
+- Uses Static and Dynamic Testing techniques.
+Example: Executing the login application and checking whether valid and invalid credentials work as expected.
+
+QE – Quality Engineering
+Meaning: QE focuses on building quality into the software throughout the Software Development Life Cycle (SDLC) using engineering practices, automation, and continuous testing.
+- Focuses on engineering quality into the product.
+- Automation-oriented.
+- Preventive and proactive approach.
+- Uses programming and scripting.
+- Involves CI/CD and continuous testing.
+Example:
+
+As an SDET / Quality Engineer, you:
+1. Write Python automation scripts using Selenium or Playwright.
+2. Develop API automation frameworks using Pytest and Requests.
+3. Integrate automated tests into Jenkins or GitHub Actions.
+4. Execute regression tests automatically.
+5. Analyze failures and identify defects.
+
+
+Levels of software Testing
+--------------------------
+unit testing:
+    A unit is a single component or module of a software
+    unit testing conducts on a single program or single module
+    unit testing is whitebox testing technique
+    unit testing is conducted by the developers
+    unit testing techniques:
+        - Basis path testing (Every line in the code should be executed at once)
+        - Control structure testing 
+            Conditional coverage
+            Loops coverage
+        - Mutation testing(testing the code with multiple sets of data)
+
+integration testing:
+    Integration testing performed between 2 or more modules.
+    Integration testing focuses on checking data communication between multiple modules
+    Integrated testing is white box technique 
+    Types of integration testing:
+        Incremental integration testing:
+            incrementally adding the modules and testing the data flow between the modules
+            2 approaches:
+                Top down
+                    incrementally adding the modules and testing the data flow between the modules. and ensure the module added is the child of previous module
+                Bottom up
+                    incrementally adding the modules and testing the data flow between the modules. and ensure the module is added is the parent of previous module
+        Non-incremental integration testing:
+            Adding all the modules in a single shot and test the data flow between the modules
+system testing:
+    Testing over all functionality of the application with respective client requirements
+    It is a black box testing technique and conducted by testing team
+    After completion of component and integration level testing's we start system testing
+    Before conducting system testing,we should know the customer requirements
+    System Testing focuses on below aspects:
+        User interface(GUI)
+        Functional testing
+        Non-functional testing
+        usability testing
+        
+User Acceptence testing:(Conducted by customers & actual users)
+    After completion of system testing UAT conducts acceptance testing in 2 levels
+    Alpha testing(customers or uses will test the software in dev or testing environment....)
+    Beta testing (Basic testing.....)
+
+
+
+System Testing Types
+--------------------
+System Testing (Testing the over all functionality of the application or software)
+- GUI Testing:
+    Is a process of testing the user interface of an application
+    A graphical user interface includes all elements such as menus, checkboxes, buttons, colors, fonts, sizes, content and images.
+    GUI Testing checklist:
+        1. testing the size, position, width, height of the elements
+        2. testing of the error messages that are getting displayed
+        3. testing the different sections of the screen
+        4. testing of the font whether it is readable or not
+        5. testing the alignment of the texts and other elements like icons, buttons, etc. are in proper place or not
+        6. testing the color of the fonts
+        7. testing whether the image has good clarity or not
+        8. testing the alignment of the images
+        9. testing of the spelling
+        10. the user must not get frustrated while using the system inteface
+        11. testing whether the interface is attractive or not
+        12. testing of the scrollbars according to the size of the page if any
+        13. testing of the disabled fields if any
+        14. testing of the size of the images
+        15. testing of the headings whether it is propely aligned or not
+        16. testing of the color of the hyperlink
+        17. testing UI elements like button, textbox, text area, checkbox, radio buttons, dropdowns, links etc...
+
+- Usability Testing:
+   During this testing validates application provided context sensitive help or not to the user
+   Checks how easily the end users are able to understand and operate the application is called usability tesing 
+
+- Functional Testing:
+    Functional is nothing but behavior of application
+    Functional testing talks about how your feature should work
+    Where we have to focus:
+        1. Object property testing:
+            Verifying the properties of objects present on the application
+            Ex: Enable, disable, present
+        2. Database testing:
+            DML Operations
+            Grey box testing => Whitebox + Blackbox 
+
+        3. Error handling:
+            Verifying the error message while performing incorrect actions on the application
+            Error messages should be readable and understandable
+
+        4. Calculations/ Manipulations testing:
+            tester should verify the calculations working as expected
+        5. Links existence & links execution:
+            Where exactly the links are placed -> links existence
+            links are navigating to proper page or not? -> links execution
+
+            Internal links -> same page
+            external links -> new page
+            broken links -> no target page (not having proper implementation or in implementation)
+
+        6. Cookies & Sessions
+            Cookies are temporary files created by browser while browsing the pages through internet
+            Sessions are time slots created by server, sessions will be expired after some time (if you are idel for some time)
+
+
+- Non-Functional Testing:
+    Once the application functionality is stable then we do non-functional testing
+    Focus on performancee, load it can take and security etc.
+    Non Functional testint types:
+        Peformance testing ( speed of the application )
+            - load testing
+                Gradually Increasing load on the application slowy then check the speed of the application.
+
+            - stress testing
+                Suddenly increase/decrease load on the application , then check the speed of the application
+
+            - Volume testing
+                check how much data is able to handle by the application
+        Security testing:
+            How secure our application.
+            Authentication -> user is valid or not
+            Authorization -> user is valid but don't have permissions to access specific features.....
+        Recovery testing:
+            Check the system change to abnormal to normal
+        compatibility testing:
+            Checks whether our application or software is compatiable with the different os's
+            Forward compatibility:
+
+            Backward compatibility:
+
+            Hardware compatability:
+                Configuration testing
+        Configuration testing
+        Installation testing:
+            Screens are clear to understand or not?
+            Simple or not?
+            Un-installation is happening or not ?
+
+        Sanitation / Garbage testing:
+            If any application provides extra features or functionalities then we can consider them as bug.
+
+Functional Vs Non-functional
+----------------------------
+Validates functionality of software , Verify the performance, security, reliability of the software
+Functionality describes what software does , Non-functionality describes how software works
+Concentrates on user requirement, Concentrates on user expectation
+Functional testing takes place before non-functional testing, non-functional testing performed after finishing functioanl testing
+
+
+Software Testing Terminology
+----------------------------
+Regression Testing:
+    - Testing conducts on modified build to make sure there will not be impact on existing functionality because of changes like adding/deleting/modifying features....
+    Regression Testing types:
+        - Unit Regression Testing:
+            Testing only the changes/modifications done by the developer
+        - Regional Regression Testing:
+            Testing the modified module along with the impacted modules
+            Impact analysis meeting conducts to identify the impacted modules with QA & Dev
+        - Full Regression
+            Testing the main feature & remaining part of the application.
+            Ex: Dev has done changes in many modules, instead of identifying impactd modules, we perform one round of full regression
+
+Re-testing:
+    - Whenever the developer fixed a bug, tester will test the bug fix is called re-testing
+    - Tester close the bug if it worked otherwise re-open and send to developer
+    - To ensure that the defects which were found and posted in the earlier build were fixed or not in the current build
+    Example:
+        - Build 1.0 was released. Test team found some defects (Defect id 101, 102)
+        - Build 1.1 was released, now testing the defects 101 and 102 in this build is retesting
+
+Smoke Testing vs Sanity Testing
+-------------------------------
+Smoke and Sanity testing come into the picture after build release
+
+Smoke test is done to make sure build we received from the development team is testable/stable or not
+Sanity test is done during the release phase to check for the main functionalities of the application without going deeper
+
+Smoke testing is performed by both developers and testers
+sanity tesing is performed by testers alone
+
+smoke testing, build may be either stable or unstable
+sanity testing, build is relatively stable
+
+It is done on initial builds
+It is done on stable builds
+
+It is a part of basic testing
+it is a part of regression testing
+
+Usually it is done everytime there is a new build release
+It is planned where there is no enough time to do in-depth testing
+
+
+Exploratory Testing
+-------------------
+- We have to expore the application, understand completely and test it.
+- Understand the application, identify all possible scenarios, document it then use it for testing
+- We do exploratory when the application ready but there is no requirement
+- Test Engineers will do exploratory testing when there is no requirement
+Drawbacks:
+    - You might misunderstand any feature as a bug or any bug as a feature since you do not have requirement
+    - If there is any bug in application, you will never know about it.
+
+Adhoc Testing
+-------------
+- Testing application randomly without any test cases or any business requirement document.
+- Adhoc testing is an informal testing type with an aim to break the system
+- Tester should have knowledge of application even through he doesn't have requirements/test cases
+- This testing is usally an unplanned activity.
+
+Monkey/Gorilla Testing
+----------------------
+- Testing application randomly without any test cases or any business requirement document
+- Adhoc testing is an informal testing type with an aim to break the system
+- Tester do not have knowledge of application
+- Suitable for gaming application
+
+Explore Vs Adhoc Vs Monkey
+--------------------------
+No documentation
+No documentation
+No documentation
+
+No plan
+No plan
+No plan
+
+Informal testing
+Informal testing
+Informal testing
+
+Testers doesn't know application functionality
+Testers should know application functionality
+Testers doesn't know application functionality
+
+Random testing
+Random Testing
+Random Testing
+
+Intension is to learn or explore functionality of application
+Intension is to break the application/find out corner defects
+Internsion is to break the application/find out corner defects
+
+Any application which is new to tester
+Any applications
+Gaming applications
+
+
+Positive Testing:
+    - Testing the application with valid inputs is called Positive testing
+    - It checks whether an application behaves as expected with positive inputs
+
+Negative Testing:
+    - Testing the application with invalid inputs is called Negative testing
+    - It checks whether an application behaves as expected with the negative inputs
+
+End to End testing:
+    Testing the overall functionalities of the system including the data integration among all the modules is called end-to-end testing....
+
+Globalization Testing:
+    - Performed to ensure the system or software application can run in any culture or local environment
+    - Different aspects of the software application are tested to ensure that it supports every language and different attributes
+    - It tests the different currency formats, mobile number formats and address formats are supported by the application
+    - For example, Facebook.com supports many of the languages and it can be accessed by people of different countries. Hence it is an globalized product
+
+Localization Testing:
+    - Peformed to check system or software application for a specific geographical and culture environment
+    - Localized product only supports the specific kind of language and is usable only in specific region
+    - It tests the specific currency format, mobile number format and address format is working properly or not
+    - For example, Baidu.com supports only the chinese language and can be accessed only by people of few countries. Hence it is localized product
+
+
+Test Design Techniques
+----------------------
+Test design techniques helps to design better cases.
+Reduce the number of test cases to be executed
+Techniques:
+    1. Equivalence class partioning(ECP):
+        Value check
+        clasify/devide/partition the data into multiple classes
+        partition data into various classes and we can select data according to class then test.
+        It reduce the number of test-cases and saves time for testing
+    2. Boundru value analysis(BVA):
+        Boundary of the value.
+        BVA technique used to check boundaries of the input.
+        min, min+1, min -1, max , max+1, max - 1
+    3. Decision Table based testing:
+        If we have more number of condition/ actions then we use decision table technique
+
+        Decision table is also called Cause-Effect Table
+        This technique will be used if we have more conditions and corresponding actions.
+        In decision table technique, we deal with combinations of inputs
+        To identify the test cases with decision table, we consider conditions and actions
+
+    4. Statis transition:
+        In state transition technique changes in input conditions change the state of the application
+        This testing technique allows the tester to test the behavior of an AUT
+        The tester can perform this action by entering various input conditions in a sequence
+        In state transition technique, the testing team provides positive as well as negative input test values for evaluating the system behavior.
+
+    5. Error Guessing:
+        Error guessing is one the testing technique used to find bugs in a software application based on tester's prior experience.
+        In error guessing we don't follow any specific rules.
+        It depends on tester analytical skills and experience
+        Some of the examples are:
+            - Submitting a form without entering values
+            - Entering invalid values such as entering alphabets in the numeric field
+
+Input domain testing:
+--------------------
+The value will be verified in the text/input fields...
+We use ECP & BVA techniques.
+
+
+04/02/2026
+STLC – Software Testing Life Cycle
+Definition:
+
+STLC (Software Testing Life Cycle) is a sequence of systematic activities performed by the testing team to ensure software quality and verify that the application meets the specified business and functional requirements.
+
+STLC consists of six major phases:
+1. Requirement Analysis
+In this phase, the testing team analyzes the requirements to understand what needs to be tested.
+
+Activities:
+- Analyze business and functional requirements.
+- Identify testable requirements.
+- Identify testing scope.
+- Identify testing types (Functional, Regression, Integration, etc.).
+- Identify test environment and required tools.
+- Clarify doubts with developers, business analysts, and stakeholders.
+- Prepare the Requirement Traceability Matrix (RTM).
+Deliverable: RTM, requirement clarification document, and testability assessment.
+2. Test Planning
+In this phase, the test manager or QA lead prepares a strategy and plan for testing.
+
+It answers three important questions:
+- What to test?
+- How to test?
+- When to test?
+Activities:
+- Identify testing resources.
+- Define team roles and responsibilities.
+- Perform test estimation.
+- Define testing scope and objectives.
+- Select testing tools and techniques.
+- Prepare the Test Plan document.
+- Review the Test Plan.
+- Obtain Test Plan approval/sign-off.
+Deliverable: Test Plan document.
+3. Test Case Development (Test Designing)
+In this phase, the testing team designs test scenarios and test cases based on the analyzed requirements.
+
+Activities:
+- Prepare test scenarios.
+- Prepare test cases.
+- Prepare test data.
+- Review test cases.
+- Map test cases to requirements using RTM.
+- Obtain test case review approval/sign-off.
+Deliverables: Test scenarios, test cases, test data, and updated RTM.
+4. Test Environment Setup
+In this phase, the required testing environment is configured before test execution begins.
+
+Activities:
+- Set up hardware and software requirements.
+- Configure the test environment.
+- Deploy the application build.
+- Configure databases and test data.
+- Install and configure testing tools.
+- Perform smoke testing to verify environment readiness.
+Deliverable: Ready-to-use test environment.
+5. Test Execution
+In this phase, the testing team executes the prepared test cases in the configured test environment.
+
+Activities:
+- Execute test cases.
+- Compare actual results with expected results.
+- Mark test cases as Pass, Fail, Blocked, or Not Executed.
+- Identify and report defects.
+- Perform retesting after defect fixes.
+- Perform regression testing.
+- Prepare test execution reports and logs.
+- Update RTM.
+Deliverables: Test execution report, test logs, and defect reports.
+6. Test Cycle Closure
+In this phase, the testing team evaluates the overall testing process and prepares closure reports.
+
+Activities:
+- Analyze test execution results.
+- Analyze defect reports.
+- Evaluate whether exit criteria are met.
+- Calculate test coverage.
+- Identify lessons learned.
+- Prepare the Test Closure Report.
+- Obtain testing sign-off.
+Deliverables: Test Closure Report, metrics, and lessons learned.
+
+Test Plan Contents
+------------------
+A Test Plan is a document that describes the test scope, test strategy, objectives, schedule, deliverables and resources required to perform testing for a software product..
+
+Test Plan template contents:
+    1. Overview
+    2. Scope:
+        inclusions
+        Test Environment
+        Exclusions
+    3. Test strategy
+    4. Defect reporting procedure
+    5. Roles/Responsibilities
+    6. Test schedule
+    7. Test Deliverables
+    8. Pricing
+    9. Entry and Exit criteria
+    10. Suspension and resumption criteria
+    11. Tools
+    12. Risks and Mitigations
+    13. Approvals
+
+Use case , Test Scenario and Test case:
+---------------------------------------
+Use case:
+    Use case describes the requirement
+    Use case contains THREE items
+        - Actor:
+            Which is the user, which can be a single persion or group of people, interacting with a process
+        - Action: 
+            which is reach the final outcome
+        - Goal/Outcome:
+            Which is the successful user outcome
+
+Test Scenario:
+    A possible area to be tested (What to test)
+
+Test Case:
+    Step by step actions to be performed to validate functionality of AUT(Applicatin under test)(how to test)
+    Test case contains test steps, expected result and actual result
+
+Use case Vs Test case:
+----------------------
+Use case :
+    Describes functional requirement, prepared by Business analyst(BA)
+
+Test case:
+    Describes test steps/ procedures, prepared by test engineer
+
+
+Test scenario Vs Test Case:
+--------------------------
+Test scenario:
+    Test scenario is 'What to be tested'
+
+Test case:
+    How to be tested
+
+Test Suite
+----------
+Test suite is group of test cases which belongs to same category
+
+What is Test case?:
+------------------
+A Test case is  set of actions executed to validate a particular feature or functionality of your software application
+
+Test case contents
+------------------
+    1. Test case ID
+    2. Test case title
+    3. Description
+    4. Pre-condition
+    5. Priority (p0, p1, p2, p3) - order
+    6. Requirement ID
+    7. Steps/ Actions
+    8. Expected Result
+    9. Actual result
+    10. Test data
+
+Requirement Traceability Matrix(RTM)
+------------------------------------
+You have written 100 testcase, how exactly know whether you have covered all the scenarios or not?
+    As a tester, while writing test cases parallely we also writing one more document is called RTM which contains Requirement ID's and test case ID's
+RTM (Requirement Traceability Matrix) is a document used to map requirements with their corresponding test cases to ensure that all requirements are covered during software testing.
+
+Main Purpose:
+The main purpose of RTM is to ensure that every requirement has corresponding test cases and that no functionality is missed during testing.
+2. Parameters included in RTM
+Your three parameters are correct. However, a practical RTM can contain additional columns.
+Parameter	Description
+Requirement ID	Unique ID assigned to each requirement
+Requirement Description	Description of the requirement
+Test Scenario ID	Related test scenario ID
+Test Case ID(s)	Test cases mapped to the requirement
+Test Case Status	Pass, Fail, Blocked, Not Executed
+Requirement Status	Covered, Not Covered, Partially Covered
+
+3. Example – Banking Application Login
+Let's assume we have three requirements.
+Requirement ID	Requirement Description	Test Case IDs
+REQ_LOGIN_001	User should log in with valid credentials	TC_001, TC_002
+REQ_LOGIN_002	Invalid credentials should display an error message	TC_003, TC_004
+REQ_LOGIN_003	Password should be masked	TC_005
+
+This mapping is an example of an RTM.
+4. Types of Traceability
+There are three commonly discussed types:
+1. Forward Traceability: Requirement → Test Cases. Ensures all requirements are tested.
+2. Backward Traceability: Test Cases → Requirements. Ensures no unnecessary test cases are created without requirements.
+3. Bidirectional Traceability: Both forward and backward mapping.
+
+Test Environment
+----------------
+Test environment is a platform specially build for test case execution on the software product
+It is created by integrating the required software and hardware along with proper network configurations
+Test environment simulates production / real environment
+Another name of test environment is Test Bed
+
+Test Execution:
+--------------
+During this phase, test team will carry out the testing based on the test plans and the test cases prepared
+Entry Criteria:
+    Test cases,Test Data & Test plan
+Activities:
+    - Test cases are executed based on the test planning
+    - status of test cases are marked, like passed, failed, blocked,run and others
+    - Documentation of test results and log defects for failed cases is done
+    - All the blocked and failed test cases are assigned bug ids
+    - Retesting once the defects are fixed
+    - Defects are tracked till closure
+Deliverables:
+    Provides defect and test case execution report with completed results
+
+
+Guidelines for test execution
+-----------------------------
+The build being deployed to the QA environment is the most important part of the test execution cycle
+Test execution is done in QA environment
+Test execution happens in multiple cycles
+Test execution phase consists executing test cases + test scripts(if automation)
+
+
+
+Defects/Bugs
+------------
+Any mismatched functionality found in a application is called as defect/bug/issue
+During test execution test engineers are reporting mismatches as defects to developers through templates or using tools
+Defect reporting tools:
+    - clear quest
+    - DevTrack
+    - Jira
+    - Quality Center
+    - Bug Jilla
+
+Defect Report Contents:
+----------------------
+1. Defect Id: Unique identification number for the defect
+2. Defect Description: Detailed description of the defect including information about the module in which defect was found
+3. Version: Version of the application in which defect was found
+4. Steps: Detailed steps along with screenshots with which the developer can reproduce the defects
+5. Date raised: Date when the defect is raised
+6. Reference: Where you provide reference to the documents like requirements,design, architecture or may be even screenshots of the error to help understand the defect
+7. Detected by: Name/ID of the tester who raised the defect
+8. Status: Status of the defect, more on this later
+9. Fixed by: Name/Id of the developer who fixed it
+10. Date closed: Date when the defect is closed
+11. Severity: Which describes the impact of the defect on the application
+12. Priortiy: Which is related to defect fixing urgency. Severity priority could be high/medium/Low based on the impact urgency at which the defect should be fixed respectively
+
+
+Defect classification
+---------------------
+severity:
+    Blocker
+    Critical
+    Major
+    Minor
+Priority:
+    P1
+    P2
+    P3
+
+Defect Severity:
+----------------
+Severity describes the seriousness of defect and how much impact on business workflow
+Defect severity can be categorized into four class:
+    Blocker(show stopper):
+        This defect indicates nothing can proceed futher
+        Ex: They cannot proceed further
+    Critical:
+        The main/basic functionality is not working. Customer business workflow is broken. They cannot proceed further
+        Ex: Fund transer is not working in net banking
+        Ex: Ordering product in commerce application is not working
+    Major:
+        It cause some undesirable behavior, But the feature/applicatio is still functional.
+        Ex: After sending email there is no confirm message
+        Ex: After booking cab there is no confirmation
+    Minor:
+        It won't cause any major break-down of the system
+        Ex: Look and feel issues, spellings, alignment
+    
+Defect Priority
+---------------
+Priority describes the importance of defect
+Defect priority states the order in which a defect should be fixed
+Defect priority can be categorized into 3 class:
+    p0(High): The defect must be resolved immediately as it affects the system severly and cannot be used until it is fixed
+    p1(Medium): It can wait until a new version/build is created
+    p2(Low): Developer can fix it in later releases
+
+Defect Resolution
+-----------------
+After receiving the defect report from the testing team, development team conduct a review meeting to fix defects. Then they send a resolution type to the testing team for further communication
+Resolution Types:
+    Accept
+    Reject
+    Duplicate
+    Enhancement
+    Need more information
+    Not reproduceable
+    Fixed
+    As Designed
+
